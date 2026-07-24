@@ -29,7 +29,7 @@ app.post('/api/audit', async (req, res) => {
 });
 
 // Fallback to index.html for unknown routes (SPA like behavior)
-app.get('*', (req, res) => {
+app.use((req, res) => {
     res.sendFile(path.join(__dirname, 'public', 'index.html'));
 });
 
