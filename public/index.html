@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Pulse | Website Auditor</title>
+    <meta name="description" content="A powerful web tool that audits any URL and extracts SEO metrics instantly.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <div class="logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                <h1>Page Pulse</h1>
+            </div>
+            <p class="subtitle">Instant SEO & Performance Audit</p>
+        </header>
+
+        <main>
+            <div class="search-box">
+                <form id="auditForm">
+                    <div class="input-group">
+                        <input type="url" id="urlInput" placeholder="https://example.com" required autocomplete="off">
+                        <button type="submit" id="submitBtn">
+                            <span>Analyze</span>
+                            <div class="spinner" id="spinner"></div>
+                        </button>
+                    </div>
+                </form>
+                <div id="errorMessage" class="error-message hidden"></div>
+            </div>
+
+            <div id="resultsContainer" class="results-container hidden">
+                <div class="results-header">
+                    <h2>Audit Report</h2>
+                    <span id="targetUrlDisplay" class="url-badge"></span>
+                </div>
+                
+                <div class="metrics-grid">
+                    <div class="metric-card">
+                        <div class="metric-icon status-icon"></div>
+                        <div class="metric-info">
+                            <h3>HTTP Status</h3>
+                            <p id="metricStatus" class="metric-value">--</p>
+                        </div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-icon time-icon"></div>
+                        <div class="metric-info">
+                            <h3>Response Time</h3>
+                            <p id="metricTime" class="metric-value">--</p>
+                        </div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-icon h1-icon"></div>
+                        <div class="metric-info">
+                            <h3>H1 Count</h3>
+                            <p id="metricH1" class="metric-value">--</p>
+                        </div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-icon img-icon"></div>
+                        <div class="metric-info">
+                            <h3>Images missing Alt</h3>
+                            <p id="metricImg" class="metric-value">--</p>
+                        </div>
+                    </div>
+                    <div class="metric-card full-width">
+                        <div class="metric-icon word-icon"></div>
+                        <div class="metric-info">
+                            <h3>Word Count (Approx)</h3>
+                            <p id="metricWords" class="metric-value">--</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="meta-section">
+                    <div class="meta-item">
+                        <h3>Page Title</h3>
+                        <p id="metricTitle">--</p>
+                    </div>
+                    <div class="meta-item">
+                        <h3>Meta Description</h3>
+                        <p id="metricDesc">--</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    
+    <footer>
+        <p>Built for Digital Heroes Training Task. <a href="https://digitalheroesco.com" target="_blank" rel="noopener noreferrer">digitalheroesco.com</a></p>
+    </footer>
+
+    <script src="/app.js"></script>
+</body>
+</html>
