@@ -6,7 +6,7 @@ Built for the Digital Heroes Training Task.
 
 ## Live Demo
 
-*Add your deployed link here: [Live Link](https://your-deployed-app.com)*
+**Deployed Application:** [Page Pulse Live](https://digital-heroes-lemon.vercel.app/)
 
 ## Setup Instructions
 
