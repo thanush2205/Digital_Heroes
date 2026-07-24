@@ -71,3 +71,7 @@ Built for the Digital Heroes Training Task.
 3. **Custom CSS Architecture (Glassmorphism & Gradients):**
    * **Decision**: Instead of relying on a CSS framework like Bootstrap or generic utility classes, I crafted a custom Vanilla CSS solution employing CSS variables, glassmorphism (`backdrop-filter`), and subtle animated gradients.
    * **Reasoning**: To deliver a "world-class" and premium user experience out of the box without the bloat of external libraries. Vanilla CSS variables allow for easy theme scaling, while specific design choices like blurs and dark mode afford a modern, visually striking aesthetic that immediately captures user attention.
+
+## AI Usage Statement
+
+While the core architecture, parsing logic, and custom styling were designed and hand-coded from scratch to ensure complete control over the application's performance, AI (Cursor/ChatGPT) was used sparingly as a development aid. Specifically, it was utilized to quickly generate standard boilerplate code (like the `package.json` setup), scaffold the Jest test structures, understand the best practices for using `cheerio` to parse HTML content efficiently, and proofread this documentation for clarity.
